@@ -78,3 +78,4 @@ if st.button("Submit Registration"):
     else:
         st.error("Please fill at least your Name and Roll Number before submitting.")
 
+

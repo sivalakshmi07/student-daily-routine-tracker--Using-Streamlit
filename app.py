@@ -14,7 +14,7 @@ st.markdown("""
 
 #4. interactive selection student name
 st.subheader("Student info")
-name=st.text_input("Enter ur name:","Aman")
+name=st.text_input("Enter ur name:","Siva")
 
 # 5 message
 st.write(f"Hello **{name}**,hope you have a productive day!")
@@ -77,3 +77,4 @@ if st.button("Submit Registration"):
         st.write(f"**Comments:** {comments if comments else 'No extra comments'}")
     else:
         st.error("Please fill at least your Name and Roll Number before submitting.")
+
